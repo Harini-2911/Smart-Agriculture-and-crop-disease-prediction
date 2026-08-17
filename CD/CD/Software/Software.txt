@@ -1,0 +1,7 @@
+Software 
+
+Visual Studio Code Extensions
+   Python- Version 3.10.0
+   Jupyter Notebook -7.5.5
+Arduino IDE - Version 2.3.x
+Anaconda Distribution - Version 2025.12-2

@@ -1,0 +1,10 @@
+REFERENCE PAPER LINK
+
+1. Internet of Things for the Future of Smart Agriculture :A Comprehensive Survey of Emerging Technologies-https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9374808
+2. A Smart Home Agriculture System Based on Internet of Things-https://www.researchgate.net/publication/352910946_A_Smart_Home_Agriculture_System_Based_on_Internet_of_Things
+3. Industrial Internet of Things (IIoT) and 3D Reconstruction Empowered Smart Agriculture System-https://ieeexplore.ieee.org/document/9975929?denied=
+4. Integrating IoT and Machine Learning for Smart Irrigation Systems in Agriculture-https://www.researchgate.net/publication/381727057
+_Integrating_IoT_and_Machine_Learning_for_Smart_Irrigation_Systems_in_Agriculture
+5. Smart Agriculture System Using IoT and Cloud Computing-https://www.researchgate.net/publication/363115994_Smart_Agriculture_System_Using_IoT_and_Cloud_Computing
+6. IoT-Based Smart Control System for Monitoring Agriculture-https://www.researchgate.net/publication/378539618_IoT-Based_Smart_Control_System_for_Monitoring_Agriculture
+7. Implementation and Evaluation of Smart Agriculture System Based on Big Data Analytics-https://www.researchgate.net/publication/3781158_Implementation_and_Evaluation_of_Smart_Agriculture_System_based_on_Big_Data_Analytics
